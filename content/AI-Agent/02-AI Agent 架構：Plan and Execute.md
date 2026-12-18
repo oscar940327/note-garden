@@ -1,4 +1,6 @@
 ---
+aliases:
+  - ai-agents/02-ai-agent-架構：plan-and-execute
 title: "02-AI Agent 架構：Plan and Execute"
 source: "https://www.bilibili.com/video/BV1X6Vo6EEMs/"
 platform: "bilibili"

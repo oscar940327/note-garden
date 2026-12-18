@@ -1,4 +1,6 @@
 ---
+aliases:
+  - ai-agents/03-ai-agent-架構：reflection——以評估、反思與策略記憶迭代改善輸出
 title: AI Agent 架構：Reflection——以評估、反思與策略記憶迭代改善輸出
 source: https://www.bilibili.com/video/BV1fSV26aEMQ/
 platform: bilibili

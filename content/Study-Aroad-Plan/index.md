@@ -1,4 +1,6 @@
 ---
+aliases:
+  - study-abroad-plan
 title: 留學規劃
 tags:
   - 留學
@@ -388,7 +390,7 @@ https://docs.google.com/document/d/1kkCEH9ymuHw8Gf8XtSeiFk8eVpd2DFORzT8ziKkZKdA/
 ## 參考資料
 
 - [選校分級參考](https://opencs.app/grade/)：原筆記保存的選校網站；其他費用與申請機會數字仍缺來源。
-- [[index|筆記首頁]]：本站入口。
+- [筆記首頁](../index.md)：本站入口。
 
 ---
 

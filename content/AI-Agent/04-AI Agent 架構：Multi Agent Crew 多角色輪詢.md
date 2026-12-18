@@ -1,4 +1,6 @@
 ---
+aliases:
+  - ai-agents/04-ai-agent-架構：multi-agent-crew-多角色輪詢
 title: AI Agent 架構：Multi-Agent Crew 多角色輪詢
 source: https://www.bilibili.com/video/BV1jf7X6sEtx/
 platform: bilibili
